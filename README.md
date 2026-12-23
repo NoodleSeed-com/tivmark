@@ -120,6 +120,30 @@ Everything runs on Cloud Run in the `tivmark-app` GCP project — see
 
   The deploy prints the non-secret public embed id for the marketing surface.
 
+## License
+
+Noodle Seed licenses its original source code, tests, build scripts and
+technical documentation in this repository under the
+[Apache License, Version 2.0](LICENSE). This covers the assistant, the
+marketing site's implementation and our changes to the web application.
+
+The web application builds on the [BoxyHQ SaaS Starter Kit](https://github.com/boxyhq/saas-starter-kit).
+Keep its [Apache 2.0 license](apps/web/LICENSE) and the attribution in
+[the web app README](apps/web/README.md) when redistributing it.
+
+The following materials have separate terms.
+
+- Third-party code, dependencies, fonts and external media retain their
+  original licenses. This includes any third-party material in the bundled
+  developer skills and examples.
+- The root license does not grant rights to use brand names as trademarks,
+  logos, photographs or other artwork. Check the rights for each asset in
+  `apps/marketing/images/` and `apps/web/public/` or replace it before reuse.
+  Existing permissions from the original authors still apply.
+- The license covers the implementation of the marketing site. It excludes
+  promotional copy and the privacy policy. Supply your own text when deploying
+  a version for your organization.
+
 ## History
 
 `apps/web` was imported from the former standalone `NoodleSeed-com/tivmark-app`
